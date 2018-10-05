@@ -41,7 +41,7 @@ Linux 커널(특히 기능 그래프 추적기)의 ftrace 프레임워크를 기
 우분투의 공식 사이트는 http://www.ubuntu.com 이고, 우분투의 최신 버전은 Ubuntu 9.04버전이다. 공식 사이트에 들어가서 자신의 플랫폼과 동일한 파일을 다운로드 받고 이미지 파일을 다운로드 하거나 cd로 굽는다. 
 Virtual Machine은 CPU, memory 등 하드웨어를 흉내 내는 소프트웨어이다. 이 가상 머신 위에 여러 가지 운영체제를 설치할 수 있다. 대표적 가상 머신으로는 VMWARE, VirtualBox, Virtual PC가 있다. VirtualBox는 www.virtualbox.org 에서 자신의 기본운영체제에 맞는 것을 선택해서 다운로드 받고 설치 파일을 실행하면 된다.
 
-*#### 2-(3) uftrace 설치방법
+* #### 2-(3) uftrace 설치방법
 
  Uftrace는 Os체계는 Linux이고 , Arch는 x86_64, ARM(v6 이상), AArch64이다.
 먼저, Oracle VM VirtualBox를 다운 받은 후 , 새로만들기를 들어가서 종류는 Linux, 버전은 Ubuntu(64-bit)로 선택한다. 메모리 크기는 4096MB을 선택한 후, 새 가상 하드 디스크를 만들고, 하드 디스크 파일 종류를 선택한 다음, 동적 할당 하드 디스크 파일을 선택한다. 파일은 20.00GB를 선택한 후, Oracle를 시작한다. 
