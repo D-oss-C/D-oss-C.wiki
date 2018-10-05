@@ -1,4 +1,4 @@
-1. # Git/Github PR로 이름을 쓰는 실습에서는
+#####  1. Git/Github PR로 이름을 쓰는 실습에서는
 먼저 팀원 모두가 자기의 계정에다가 README 파일을 새로 생성해서 팀 페이지에다가 pull-request
 를 걸어서 먼저 마스터것을 merge한다. 
 여기서 push, pull request, rebase에 관한것을 먼저 설명하자면
@@ -16,7 +16,7 @@ clone으로 fork한 repo에서 복사한 URL을 받아온다.
 * 마지막으로 rebase란 내가 push하기 전에 이미 다른사람이 push한 경우 충돌이 발생할 수 있다.
 이때 나의 base를 다른사람이 push한걸로 갱신할 필요가 있는데, 이때 하는것이 rebase 작업이다. rebase를 할경우, 다른사람이 push헸던걸 fetch한 후 나의 것을 합쳐서 rebase한 후 이를 다시 최종적으로 push하게 되는것을 말한다.
 
-# 우리의 C조같은 경우에는 많은 충돌이 발생했는데, 
+### 우리의 C조같은 경우에는 많은 충돌이 발생했는데, 
 처음의 master가 merge를 한 후에 각각이 push를 동시에 하는 바람에 계속 다시 fetch를 해와서
 rebase를 시켜야 하는 상황이 발생했다. 이로 인해 한 사람이 push를 끝낼때까지 기다리느라 
 시간이 많이 소요되게 되었다.
