@@ -96,7 +96,9 @@ $ uftrace replay
 2.330 us [31071] | } /* rw_verify_area */
             [31071] | __vfs_write() {
 13.830 us [31071] | tty_write();
+```
 
+```
 $cd uftrace.data.printf_xen/ ----------------> recorded data on xen
 
 $ uftrace replay
@@ -120,11 +122,19 @@ $ uftrace replay
 
 * #### printf함수란 출력해주는 함수인데 옵션들을 활용하여 여러가지 기능을 실행할 수 있다. 옵션들은 아래와 같다.
  %c : 하나의 char 형 문자를 출력
+
 %s :  char*형의 문자열을 출력
+
 %p : 주소갑을 출력
+
 %n : %n이 나오기 전까지 프린트한 문자의 개수 출력
+
 %o : 값을 8진수로 출력
+
 %x : 값을 16진수로 출력 
+
 %d 값을 singed 형태의 10진수로 출력
+
 %i : %d와 같음
+
 %u : 값을 unsinged 형태로 출력
