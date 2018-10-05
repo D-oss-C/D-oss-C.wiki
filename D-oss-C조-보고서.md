@@ -26,3 +26,30 @@ fetch를 통해서 rebase를 해서 다시 add하고 commit하고 push해야하�
 겉보기에는 단순해 보였지만, 막상 해보니 단순한 작업이 아니였다. 하지만 팀원들과 함께 코드 하나부터 열까지 다같이 봐주게 되어 예상한 시간 내에 끝낼 수 있었다.
 2일동안의 수업으로 인해서 git을 알 수 있었고, uftrace를 알 수 있었다. 
 평소 학교에서는 배울 수 없었던 점을 배울 수 있어서 뜻깊은 시간이 되었다.
+
+### 2.uftrace란, 
+*#### 2-(1)
+uftrace 도구는 C/C++로 작성된 프로그램의 실행을 추적 및 분석하는 프로그램이다.
+Linux 커널(특히 기능 그래프 추적기)의 ftrace 프레임워크를 기반으로 사용하였고, 
+사용자 스페이스 프로그램을 지원한다.
+또한, 다양한 명령과 필터를 지원하여 프로그램 실행 및 성능을 분석하는 역할을 하고 있다.
+
+* #### 2-(2)
+virtualbox + ubuntu server 세팅법
+: Debian, RPM, Gentoo, Slackware 계열중에서 설치할 리눅스의 배포판을 선택한다. 
+우분투의 공식 사이트는 http://www.ubuntu.com 이고, 우분투의 최신 버전은 Ubuntu 9.04버전이다. 공식 사이트에 들어가서 자신의 플랫폼과 동일한 파일을 다운로드 받고 이미지 파일을 다운로드 하거나 cd로 굽는다. 
+Virtual Machine은 CPU, memory 등 하드웨어를 흉내 내는 소프트웨어이다. 이 가상 머신 위에 여러 가지 운영체제를 설치할 수 있다. 대표적 가상 머신으로는 VMWARE, VirtualBox, Virtual PC가 있다. VirtualBox는 www.virtualbox.org에서 자신의 기본운영체제에 맞는 것을 선택해서 다운로드 받고 설치 파일을 실행하면 된다.
+
+*#### 2-(3)
+uftrace 설치방법
+Uftrace는 Os체계는 Linux이고 , Arch는 x86_64, ARM(v6 이상), AArch64이다.
+먼저, Oracle VM VirtualBox를 다운 받은 후 , 새로만들기를 들어가서 종류는 Linux, 버전은 Ubuntu(64-bit)로 선택한다. 메모리 크기는 4096MB을 선택한 후, 새 가상 하드 디스크를 만들고, 하드 디스크 파일 종류를 선택한 다음, 동적 할당 하드 디스크 파일을 선택한다. 파일은 20.00GB를 선택한 후, Oracle를 시작한다. 
+여기서 uftrace가 설치되려면 sudo get-install build-essential git libelf-dev
+Sudo apt-get update && sudo apt-get –y upgrade 
+Sudo apt-get install pkg-congif 
+Sudo make install을 치면 시작이 된다. 
+
+* #### 2-(4) 
+uftrace사용법
+Uftrace를 사용하려면 uftrace와 함께 해당 프로그램을 실행시킨다. 이 실행 시킨 결과를 데이터로 저장하고 저장된 데이터를 분석하면서 프로그램을 사용한다. 
+
