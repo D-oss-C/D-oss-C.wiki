@@ -73,3 +73,56 @@ Step 3. Statistics and summary
 Step 4. Print Arguments
 
 (4단계. 인수를 프린트한다.)
+
+### 3. uftrace-osseu17 실습성명
+
+printf() example
+ $cd uftrace.data.printf_kern/ ----------------> recorded data on X86_6
+$ uftrace replay
+# DURATION TID FUNCTION
+1.057 us [31071] | __monstartup();
+0.940 us [31071] | __cxa_atexit();
+           [31071] | main() {
+           [31071] | printf() {
+...
+           [31071] | sys_write() {
+           [31071] | __fdget_pos() {
+0.470 us [31071] | __fget_light();
+1.337 us [31071] | } /* __fdget_pos */
+           [31071] | vfs_write() {
+           [31071] | rw_verify_area() {
+1.224 us [31071] | security_file_permission();
+2.330 us [31071] | } /* rw_verify_area */
+            [31071] | __vfs_write() {
+13.830 us [31071] | tty_write();
+
+$cd uftrace.data.printf_xen/ ----------------> recorded data on xen
+
+$ uftrace replay
+# DURATION TID FUNCTION
+3.215 us [ 3148] | __monstartup();
+2.751 us [ 3148] | __cxa_atexit();
+           [ 3148] | main() {
+            [ 3148] | printf() {
+...
+            [ 3148] | sys_write()  {
+            [ 3148] | xen_evtchn_do_upcall() {
+           [ 3148] | irq_enter() {
+0.423 us [ 3148] | rcu_irq_enter();
+2.085 us [ 3148] | } /* irq_enter */
+...
+            [ 3148] | tty_write() {
+1.842 us [ 3148] | xen_evtchn_do_upcall();
+1.050 us [ 3148] | xen_maybe_preempt_hcall();
+25.477 us [ 3148] | } /* tty_write
+
+* #### printf함수란 출력해주는 함수인데 옵션들을 활용하여 여러가지 기능을 실행할 수 있다. 옵션들은 아래와 같다.
+ %c : 하나의 char 형 문자를 출력
+%s :  char*형의 문자열을 출력
+%p : 주소갑을 출력
+%n : %n이 나오기 전까지 프린트한 문자의 개수 출력
+%o : 값을 8진수로 출력
+%x : 값을 16진수로 출력 
+%d 값을 singed 형태의 10진수로 출력
+%i : %d와 같음
+%u : 값을 unsinged 형태로 출력
