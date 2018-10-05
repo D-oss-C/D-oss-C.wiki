@@ -76,6 +76,7 @@ Step 4. Print Arguments
 
 ### 3. uftrace-osseu17 실습성명
 
+```
 printf() example
  $cd uftrace.data.printf_kern/ ----------------> recorded data on X86_6
 $ uftrace replay
@@ -115,6 +116,7 @@ $ uftrace replay
 1.842 us [ 3148] | xen_evtchn_do_upcall();
 1.050 us [ 3148] | xen_maybe_preempt_hcall();
 25.477 us [ 3148] | } /* tty_write
+```
 
 * #### printf함수란 출력해주는 함수인데 옵션들을 활용하여 여러가지 기능을 실행할 수 있다. 옵션들은 아래와 같다.
  %c : 하나의 char 형 문자를 출력
