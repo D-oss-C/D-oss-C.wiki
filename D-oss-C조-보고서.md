@@ -54,3 +54,18 @@ Sudo make install을 치면 시작이 된다.
 
  먼저, Uftrace를 사용하려면 uftrace와 함께 해당 프로그램을 실행시킨다. 이 실행 시킨 결과를 데이터로 저장하고 저장된 데이터를 분석하면서 프로그램을 사용한다. 
 
+### 3.uftrace osseu17 실습 설명
+
+<nmap_examples>
+
+Step 1. Recompile Nmap with -pg or -finstrument-functions
+(1단계. -pg 또는 -frument-function으로 Nmap을 다시 컴파일한다.)
+
+Step 2. Nmap record & replay in 2 ~3 depth level
+(2단계. 2 ~ 3 깊이에서 Nmap 기록 및 재생한다.)
+
+Step 3. Statistics and summary
+(3단계. 통계 및 요약한다.)
+
+Step 4. Print Arguments
+(4단계. 인수를 프린트한다.)
